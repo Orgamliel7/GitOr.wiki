@@ -5,4 +5,4 @@
 3) @authors: Shahar Niknazar and Or Gamliel.
 
 
-
+![diffrences bitween monomials and polynomials](https://www.mathsisfun.com/algebra/images/polynomial-types.svg)
