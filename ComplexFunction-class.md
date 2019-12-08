@@ -2,9 +2,7 @@
 
 2) complex function has really two functions - left, right and bitween an operator (one of the five below).
 
-3) You can find great explenation for composition here: http://mathworld.wolfram.com/Composition.html
-
-[t](http://mathworld.wolfram.com/Composition.html)
+3) You can find great explenation for composition here: [composition description](http://mathworld.wolfram.com/Composition.html)
 
 4) we have 9 functions to implement - plus, multiply, divide, max, min and comp itself.
 
